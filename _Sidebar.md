@@ -1,3 +1,4 @@
+* [[Home]]
 * [[Installation]]
 * [[Lynsyn Tutorial]]
 * [[Lynsyn Hardware]]
