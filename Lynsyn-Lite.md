@@ -16,7 +16,7 @@ Lynsyn Lite (see the figure above) is an enhanced and cost optimised version of 
 
 * Includes open source software that samples and visualises the results
 
-The PMU is controlled using SW running on a host PC.  See [[Lynsyn Software]] and the [[Tutorial]] for more information.  
+The PMU is controlled using SW running on a host PC.  See [[Lynsyn Software]] and the [[Lynsyn Tutorial]] for more information.  
 
 # Contents
 
