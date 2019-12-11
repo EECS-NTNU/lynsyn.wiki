@@ -24,15 +24,15 @@ You will need to have sudo (super user) permissions to do this.  Make sure to an
 
 # Download Source Code
 
-Then download the source code by entering the following command:
+Download the source code by entering the following command:
 
-`git clone https://github.com/tulipp-eu/tulipp-tool-chain.git`
+`git clone https://github.com/EECS-NTNU/lynsyn.git`
 
 # Compile
 
 1. Go to the source directory:
 
-`cd tulipp-tool-chain/power_measurement_utility/`
+`cd lynsyn`
 
 2. Enter the following commands:
 
