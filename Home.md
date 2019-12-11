@@ -1,1 +1,4 @@
-Welcome to the lynsyn wiki!
+* [[Installation]]
+* [[Lynsyn Tutorial]]
+* [[Lynsyn Hardware]]
+* [[Lynsyn Software]]
