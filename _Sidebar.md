@@ -1,5 +1,5 @@
 * [[Installation]]
-* [[Tutorial]]
+* [[Lynsyn Tutorial]]
 * [[Lynsyn Hardware]]
   * [[Lynsyn Original]]
   * [[Lynsyn Lite]]
