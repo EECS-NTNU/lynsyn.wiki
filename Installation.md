@@ -18,7 +18,7 @@ Type in "konsole" and press enter.  The following window appears:
 
 Install the dependencies by entering the following command:
 
-`sudo apt install qt5-default libusb-1.0 git`
+`sudo apt install build-essential qt5-default libusb-1.0 git`
 
 You will need to have sudo (super user) permissions to do this.  Make sure to answer Y to any questions.
 
