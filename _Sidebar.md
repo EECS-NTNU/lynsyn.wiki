@@ -1,6 +1,5 @@
 * [[Home]]
 * [[Installation]]
-* [[Lynsyn Tutorial]]
 * [[Lynsyn Hardware]]
   * [[Lynsyn Original]]
   * [[Lynsyn Lite]]
@@ -13,3 +12,7 @@
   * [[liblynsyn]]
   * [[lynsyn-firmware]]
   * [[JTAG device list]]
+* Guides
+  * [[Power Measurements]]
+  * [[Power Profiling an Application]]
+  * [[Lynsyn as a Xilinx JTAG Debugger]]
