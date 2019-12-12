@@ -21,5 +21,6 @@ General:
 Guides:
 * [[Power Measurements]]
 * [[Power Profiling an Application]]
+* [[Measurements from the Command Line]]
 * [[Lynsyn as a Xilinx JTAG Debugger]]
 
