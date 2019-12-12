@@ -3,6 +3,8 @@ The lynsyn_tester program is used to perform all initialization tasks required a
 * Initialize nonvolatile memory
 * Calibrate sensors
 
+# Prerequisites
+
 For doing sensor calibration, the following is needed:
 
 * Adjustable current source
@@ -23,8 +25,12 @@ Only required for Lynsyn Original:
 Only required for Lynsyn Lite:
 * Adjustable voltage source
 
+# Running
+
 Run lynsyn_tester in the following way:
 
 `lynsyn_tester` for Lynsyn Lite
 
 `lynsyn_tester -b 2` for Lynsyn Original
+
+Then follow the on-screen instructions. 
