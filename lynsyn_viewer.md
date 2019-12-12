@@ -41,9 +41,19 @@ The lynsyn_viewer tool stores its sampled data in a sqlite database.  To use the
 
 ![Profile Graph](images/profilegraph.png)
 
-The main feature of lynsyn_viewer is to visualise measurement data, collected either from the lynsyn_viewer tool itself, or from the lynsyn_sampler (via CSV import).  This visualisation is a graph with time on the x axis and measurement data on the y axis.  The measurement data to plot is selected on the toolbar.  Under the measurement graph (but using the same time axis) is a gantt like graph where the CPU core activity (active functions) are visualised.
+The main feature of lynsyn_viewer is to visualise measurement data, collected either from the lynsyn_viewer tool itself, or from the lynsyn_sampler (via CSV import).
+
+
+### Graph View
+
+![Graph View](images/profilegraph.png)
+
+This visualisation is a graph with time on the x axis and measurement data on the y axis.  The measurement data to plot is selected on the toolbar.  Under the measurement graph (but using the same time axis) is a gantt like graph where the CPU core activity (active functions) are visualised.
 
 Use the mouse scroll wheel together with modifier keys on the keyboard (shift, alt, control) to zoom or adjust different aspects of the graph.
 
 Use the mouse and click-and-drag a region to zoom in on that region.  Left click a point to get point data in the status bar.  Use right mouse button to view the entire dataset. 
 
+### Table View
+
+![Table View](images/profiletable.png)
