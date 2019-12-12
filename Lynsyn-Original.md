@@ -12,7 +12,7 @@ Lynsyn Original (see the figure above) is a device designed to measure current f
 
 * The board has a JTAG switch that can programmatically switch between the internal JTAG controller and an external JTAG device
 
-The PMU is controlled using SW running on a host PC.  See [[Lynsyn Software]] and the [[Lynsyn Tutorial]] for more information.  
+The PMU is controlled using SW running on a host PC.
 
 # Contents
 
