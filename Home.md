@@ -19,8 +19,8 @@ General:
 * [[Lynsyn Software]]
 
 Guides:
-* [[Power Measurements]]
-* [[Power Profiling an Application]]
+* [[General Power Measurements]]
+* [[Power Profiling an ARM Application]]
 * [[Measurements from the Command Line]]
 * [[Lynsyn as a Xilinx JTAG Debugger]]
 
