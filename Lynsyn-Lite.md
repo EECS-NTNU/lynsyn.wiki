@@ -1,4 +1,4 @@
-![Lynsyn Lite board](images/lynsyn_lite.jpg)
+![Lynsyn Lite board](images/lynsyn_lite.png)
 
 Lynsyn Lite (see the figure above) is an enhanced and cost optimised version of Lynsyn Original.  It is designed to measure power for up to 3 different components at the same time, in addition to sample the program counters (PC) of the board under investigation.
 
