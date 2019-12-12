@@ -12,7 +12,7 @@ When only doing sensor calibration, the following is needed:
 * Adjustable current source
 * Adjustable voltage source (only for Lynsyn Lite)
 
-## Complete Reinitialization of the Board
+## Complete Reinitialisation of the Board
 
 If doing the complete process with all tests and flashing of FPGA and MCU, the following will be needed:
 
