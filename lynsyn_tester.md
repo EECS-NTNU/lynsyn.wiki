@@ -5,10 +5,14 @@ The lynsyn_tester program is used to perform all initialization tasks required a
 
 # Prerequisites
 
+## Sensor Calibration
+
 For doing sensor calibration, the following is needed:
 
 * Adjustable current source
 * Adjustable voltage source (only for Lynsyn Lite)
+
+## Full Reinitialization of the Board
 
 If doing the complete process with all tests and flashing of FPGA and MCU, the following will be needed:
 
