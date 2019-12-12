@@ -19,7 +19,6 @@ For both Lynsyn versions:
 Only required for Lynsyn Original:
 * [Xilinx FPGA development tools](https://www.xilinx.com/products/design-tools/software-zone/sdsoc.html) in the path.  Tested with SDSoC 2017.2. 
 * [Xilinx USB cable](https://www.xilinx.com/products/boards-and-kits/hw-usb-ii-g.html) (or compatible device)
-* Additional JTAG cable (Xilinx 14 pin)
 
 Only required for Lynsyn Lite:
 * Adjustable voltage source
