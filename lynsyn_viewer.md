@@ -39,8 +39,6 @@ The lynsyn_viewer tool stores its sampled data in a sqlite database.  To use the
 
 ## Visualisation of Data
 
-![Profile Graph](images/profilegraph.png)
-
 The main feature of lynsyn_viewer is to visualise measurement data, collected either from the lynsyn_viewer tool itself, or from the lynsyn_sampler (via CSV import).
 
 
