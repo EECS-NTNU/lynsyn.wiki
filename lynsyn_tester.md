@@ -14,7 +14,7 @@ For both Lynsyn versions:
 * [SiLabs Simplicity Commander](https://www.silabs.com/products/mcu/programming-options) in the path.
 * [EFM32 starter kit or development kit](https://www.silabs.com/products/development-tools/mcu/32-bit) capable of programming external devices
 * Multimeter
-* Adjustable current source (or several fixed sources)
+* Adjustable current source
 
 Only required for Lynsyn Original:
 * [Xilinx FPGA development tools](https://www.xilinx.com/products/design-tools/software-zone/sdsoc.html) in the path.  Tested with SDSoC 2017.2. 
