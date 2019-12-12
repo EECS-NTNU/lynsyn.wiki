@@ -1,4 +1,4 @@
-Two different Lynsyn versions exist: Lynsyn Original and Lynsyn Lite.  Lynsyn lite is the most recent version.
+Two different Lynsyn versions exist
 
-* [Lynsyn Original](Lynsyn-Original)
-* [Lynsyn Lite](Lynsyn-Lite)
+* [Lynsyn Original](Lynsyn-Original): The original Lynsyn board released as part of the TULIPP project. 
+* [Lynsyn Lite](Lynsyn-Lite): The newer Lynsyn board, released as part of the NIPOLECS project. 
