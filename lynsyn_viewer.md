@@ -41,6 +41,7 @@ The lynsyn_viewer tool stores its sampled data in a sqlite database.  To use the
 
 The main feature of lynsyn_viewer is to visualise measurement data, collected either from the lynsyn_viewer tool itself, or from the lynsyn_sampler (via CSV import).
 
+There are two main ways to view the profile data: A graph and a table.  Use the tabs in the main window to switch between them. 
 
 ### Graph View
 
@@ -55,3 +56,5 @@ Use the mouse and click-and-drag a region to zoom in on that region.  Left click
 ### Table View
 
 ![Table View](images/profiletable.png)
+
+The table view is only useful when doing JTAG PC sampling.  The table shows the list of all functions with time, energy and average power spent by each function.  Note that this table shows "self" data, not accumulative data.  This means that a function will only show the time/power/energy for the part that is exclusivly within the function itself, not including any called functions.
