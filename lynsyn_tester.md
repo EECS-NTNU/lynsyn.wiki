@@ -23,4 +23,8 @@ Only required for Lynsyn Original:
 Only required for Lynsyn Lite:
 * Adjustable voltage source
 
-Run `lynsyn_tester` and follow the on-screen instructions.
+Run `lynsyn_tester` in the following way:
+
+`lynsyn_tester` for Lynsyn Lite
+
+`lynsyn_tester -b 2` for Lynsyn Original
