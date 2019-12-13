@@ -34,7 +34,7 @@ Not all Vivado tools allow you to specify an XVC server.  However, they will all
 
 ## Start the Vivado hw_server
 
-Make sure Lynsyn is correctly connected to the target system with JTAG, and the target system is turned on. 
+Make sure Lynsyn is correctly connected to the target system with JTAG, and that the target system is turned on. 
 
 Also make sure you do not already have the Vivado hw_server running in the background. 
 
