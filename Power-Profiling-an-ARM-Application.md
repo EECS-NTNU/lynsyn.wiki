@@ -2,7 +2,7 @@
 
 This guide is a short tutorial on how to perform power profiling of an embedded application.  You should first read the [[General Power Measurements]] guide, as it will provide useful background. 
 
-In addition to perform power measurements, as was done in the [[General Power Measurements]], Lynsyn can also at the same time perform program counter (PC) measurements of the system being measured.  This makes it possible to correlate the power measurements with the application source code, and thus see which parts of the application is responsible for the energy consumption. 
+In addition to perform power measurements, as was done in the [[General Power Measurements]] guide, Lynsyn can also at the same time perform program counter (PC) measurements of the system being measured.  This makes it possible to correlate the power measurements with the application source code, and thus see which parts of the application is responsible for the energy consumption. 
 
 # Tool Configuration
 
