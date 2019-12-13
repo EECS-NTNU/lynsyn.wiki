@@ -13,3 +13,5 @@ Each line in the file has the following format:
 Example line for a device:
 
 `0x28e20126 12`
+
+This means that for every device on the JTAG chain, you need to know both its idcode and its irlen.  This information can be found in documentation or support software for that device. 
