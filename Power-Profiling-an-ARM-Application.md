@@ -38,5 +38,10 @@ Press OK. Lynsyn will now monitor the target and wait until the target reaches t
 
 ![Profile graph](images/profilegraph.png)
 
-Here you will see the entire profile run, with a power graph on top and the active functions of the application on the bottom.  Use the mouse scroll wheel together with modifier keys on the keyboard (shift, alt, control) to zoom or adjust different aspects of the graph.  Use the mouse and click-and-drag a region to zoom in on that region.  Left click a point to get point data in the status bar.  Use right mouse button to view the entire dataset. 
+This graph is the same one you got from the [[General Power Measurements]] guide, but has some extra information on the bottom.  There you can see the active functions of the application on the same time scale as the power measurements.  
 
+![Table View](images/profiletable.png)
+
+In addition, there is another profile view that is useful when doing PC sampling.  Click the "Profile Table" tab and the profile table as shown above appears. 
+
+The table shows the list of all functions with time, energy and average power spent by each function.  Note that this table shows "self" data, not accumulative data.  This means that a function will only show the time/power/energy for the part that is exclusivly within the function itself, not including any called functions.
