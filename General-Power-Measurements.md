@@ -24,7 +24,7 @@ Press the "Profile" toolbar button.  The following window will appear:
 
 Specify how long you want to sample by entering the number of seconds into the "Duration" text input box.  Sampling will start immediately when you press "OK".  After the specified duration, lynsyn will stop sampling and the lynsyn_viewer will show the profile data:
 
-![Profile graph](images/profile_graph_no_jtag.png)
+![Profile graph](images/profilegraph_no_jtag.png)
 
 Here you will see the entire profile run represented as a power graph with time on the X-axis.  The Y-axis can show either current, voltage or power, something you can choose with the combobox in the toolbar.  There you can also specify which sensor you are visualising. 
 
