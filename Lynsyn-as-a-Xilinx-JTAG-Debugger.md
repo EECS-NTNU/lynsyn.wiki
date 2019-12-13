@@ -30,7 +30,7 @@ After this, use XSCT the same way as you would with the native Xilinx USB JTAG c
 
 # Usage from other tools using the Vivado hw_server
 
-Not all Vivado tools allow you to specify an XVC server.  However, they will all accept a URL to a running Vivado hw_server.  For these programs you will have to start the hw_server manually and set it up to use the lynsyn_xvc server, and then connect to it from the program you want to use.
+Not all Vivado tools allow you to specify an XVC server.  However, they will all accept a URL to an already running Vivado hw_server.  For these programs you will have to start the hw_server manually and set it up to use the lynsyn_xvc server, and then connect to it from the program you want to use.
 
 ## Start the Vivado hw_server
 
