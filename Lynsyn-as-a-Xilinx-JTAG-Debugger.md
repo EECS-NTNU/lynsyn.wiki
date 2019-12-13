@@ -18,7 +18,7 @@ In vivado hw manager, you connect by clicking "open target" -> "open new target"
 
 Enter host name "localhost" and port 2542, then click "OK".
 
-If everything is setup correctly, and Lynsyn is connected to a powered-on system with JTAG, Vivado should detect your system and you can clikc "Next" and "Finish" and use Vivado with Lynsyn the same way as with the native Xilinx USB JTAG cable. 
+If everything is setup correctly, and Lynsyn is connected to a powered-on system with JTAG, Vivado should detect your system and you can click "Next" and "Finish" and use Vivado with Lynsyn the same way as with the native Xilinx USB JTAG cable. 
 
 # Usage from XSCT
 
