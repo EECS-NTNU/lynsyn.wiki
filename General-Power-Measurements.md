@@ -20,7 +20,7 @@ Open the lynsyn_viewer application by pressing Alt-F2 and then typing lynsyn_vie
 
 Press the "Profile" toolbar button.  The following window will appear:
 
-![Profile Dialog](images/profile_dialog_lite.png)
+![Profile Dialog](images/profile_dialog_no_jtag.png)
 
 Specify how long you want to sample by entering the number of seconds into the "Duration" text input box.  Sampling will start immediately when you press "OK".  After the specified duration, lynsyn will stop sampling and the lynsyn_viewer will show the profile data:
 
