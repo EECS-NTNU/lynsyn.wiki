@@ -22,5 +22,30 @@ If everything is setup correctly, and Lynsyn is connected to a powered-on system
 
 # Usage from XSCT
 
+Lynsyn can also be used with XSCT.  This is a matter of changing the way you call the connect command.  It should be done like this:
+
+`connect -xvc-url TCP:localhost:2542`
+
+After this, use XSCT the same way as you would with the native Xilinx USB JTAG cable. 
+
 # Usage from other tools using the Vivado hw_server
 
+Not all Vivado tools allow you to specify an XVC server.  However, they will all accept an URL to a running Vivado hw_server.  For these programs you will have to start the hw_server manually and set it up to use the lynsyn_xvc server, and then connect to it from the program you want to use.
+
+## Start the Vivado hw_server
+
+Make sure Lynsyn is correctly connected to the target system with JTAG, and the target system is turned on. 
+
+Also make sure you do not already have the Vivado hw_server running in the background. 
+
+Open a terminal.  Make sure the Xilinx tools are in the path (source the Vivado settings64.sh file).  Then type in the following command:
+
+`xsct`
+
+The XSCT command line tool is opened, and you can now enter xilinx commands.  Enter the following command:
+
+`connect -xvc-url TCP:localhost:2542`
+
+This will start the hw_server and have it communicate with Lynsyn.  It will print the URL you need to connect to it later.
+
+Leave the XSCT terminal open and running, and start the program you originally wanted to use.  Figure out how to connect to the hw_server from that program and enter the URL of the hw_server you just started with XSCT.  Then you should be able to continue using Lynsyn.
