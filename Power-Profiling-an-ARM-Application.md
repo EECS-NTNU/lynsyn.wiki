@@ -12,7 +12,7 @@ See [[JTAG device list]] for more information on this.
 
 # Connecting Lynsyn Lite
 
-![Lynsyn Lite Connected](images/lynsyn_connected_with_jtag_explained.png | height=100px)
+![Lynsyn Lite Connected](images/lynsyn_connected_with_jtag_explained.png)
 
 Just as for the [[General Power Measurements]] guide, you will also in this guide need to connect Lynsyn Lite to the target systems power supply.  Here we will also do PC sampling, so JTAG must also be connected.  Connect the target JTAG port on Lynsyn Lite to the JTAG connector on the target system.  This might require an adapter if the target board uses a JTAG connector different from the ARM 20 pin connector.  The picture above shows all connections. 
 
