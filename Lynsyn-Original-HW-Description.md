@@ -1,6 +1,6 @@
 # Schematic
 
-[Schematic](https://github.com/tulipp-eu/sthem/blob/master/power_measurement_utility/pcb/lynsyn_schematic.pdf)
+[Schematic](files/lynsyn_original_schematic.pdf)
 
 # Current Sensors
 
