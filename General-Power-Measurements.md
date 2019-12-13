@@ -1,6 +1,6 @@
 # Introduction
 
-This section presents a short tutorial on how to perform power measurements of any kind of electronic system using the Lynsyn Lite power measurement board. 
+This guide is a short tutorial on how to perform power measurements of any kind of electronic system using the Lynsyn Lite power measurement board. 
 
 # Installation
 

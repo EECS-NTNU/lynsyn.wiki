@@ -1,14 +1,14 @@
 # Introduction
 
-This section presents a short tutorial on how to perform power profiling of an embedded application using the Lynsyn Lite power measurement board. The Lynsyn Lite board is designed to measure power of up to three different power sources at once.  In addition, by using JTAG sampling of program counters (PC), the power measurements can be correlated with the source code of the application running on the system being measured.
+This guide is a short tutorial on how to perform power profiling of an embedded application.  You should first read the [[General Power Measurements]] guide, as it will provide useful background. 
 
-# Installation
-
-To follow this tutorial, the supporting software must be installed.  This is achieved by following the [[Installation]] guide.
+In addition to perform power measurements, as was done in the [[General Power Measurements]], Lynsyn can also at the same time perform program counter (PC) measurements of the system being measured.  This makes it possible to correlate the power measurements with the application source code, and thus see which parts of the application is responsible for the energy consumption. 
 
 # Tool Configuration
 
-Very little configuration is needed for making the Lynsyn tools work.  However, to use JTAG PC sampling, the toolchain must be made aware of some properties of the devices on the JTAG chain.  See [[JTAG device list]] for more information on this.
+JTAG PC sampling requires that the Lynsyn board knows about the JTAG chain on the board it is measuring.  Most of the information is automatically probed by Lynsyn, but some properties of the devices on the JTAG chain can not be automatically determined.  Those must, therefore, be specified by the user through a config file.  The provided config file already has information about several common devices, but if your system has extra devices not present in the provided config file, information about these must be entered. 
+
+See [[JTAG device list]] for more information on this.
 
 # Connecting Lynsyn Lite
 
