@@ -38,3 +38,6 @@ Open the lynsyn_viewer application by pressing Alt-F2 and then typing lynsyn_vie
 Open the File menu and choose "Import CSV".  The following dialog should appear:
 
 ![Import Dialog](images/import.png)
+
+Enter the name of the CSV file (or use the ... button to choose the file with a file dialog).  If this CSV file also has program counter samples, you should also enter the elf file of the application in order to get function information.  Press "OK" to import the data into the lynsyn_viewer application.
+
