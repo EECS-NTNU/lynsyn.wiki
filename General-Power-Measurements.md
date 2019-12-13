@@ -10,7 +10,7 @@ To follow this tutorial, the supporting software must be installed.  If you have
 
 ![Lynsyn Lite Connected](images/lynsyn_connected_no_jtag_explained.png)
 
-At least one of the sensors of the Lynsyn board must be connected to the device that is to be measured.  The general idea is to measure the power delivered to a device from a power supply.  To do this, the + and GND leads going between the power supply and the device to be measured must be routed through the Lynsyn sensor.  The power supply GND lead should be connected to the Lynsyn GND connector, and the power supply + lead should be routed through the Lynsyn power sensor.  This is shown in the figure above.  
+At least one of the sensors of the Lynsyn board must be connected to the device that is to be measured.  The general idea is to measure the power delivered to a device from a power supply.  To do this, the + and - leads going between the power supply and the device to be measured must be routed through the Lynsyn sensor.  The power supply - lead should be connected via the Lynsyn GND connector, and the power supply + lead should be routed through the Lynsyn power sensor.  This is shown in the figure above.  
 
 # Power Profiling an Application
 
