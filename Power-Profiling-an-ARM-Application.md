@@ -14,9 +14,7 @@ See [[JTAG device list]] for more information on this.
 
 ![Lynsyn Lite Connected](images/lynsyn_connected.png)
 
-Lynsyn Lite must be connected to the target system in order to power profile an application.  See the figure above.  Connect the GND port to 0V (GND) on the target power supply.  Cut the positive power supply cable you want to measure and route it through the + to - connection of a power sensor on Lynsyn Lite.
-
-This is sufficient to just measure power on a target system.  If it is also desirable to correlate the measurements with the application source code, JTAG must also be connected.  Connect the target JTAG port on Lynsyn Lite to the JTAG connector on the target system.  This might require an adapter if the target board uses a JTAG connector different from the ARM 20 pin connector. 
+Just as for the [[General Power Measurements]] guide, you will also in this guide need to connect Lynsyn Lite to the target systems power supply.  Here we will also do PC sampling, so JTAG must also be connected.  Connect the target JTAG port on Lynsyn Lite to the JTAG connector on the target system.  This might require an adapter if the target board uses a JTAG connector different from the ARM 20 pin connector.  The picture above shows all connections. 
 
 # Power Profiling an Application
 
@@ -28,7 +26,7 @@ Press the "Profile" toolbar button.  If Lynsyn was correctly connected and the t
 
 ![Profile Dialog](images/profile_dialog_lite.png)
 
-To just run power measurements, specify a time duration and unselect "Use breakpoints" and unselect all cores.  Then press "OK".  This is, however, not exploiting the full potential of the Lynsyn.  To do a full application power profile with a specified start and stop, do the following:
+To do a full application power profile with a specified start and stop, do the following:
 
 * Select "Use Breakpoints"
 * Fill in a start breakpoint.  One possibility is "main", which will then start profiling at the start of the application.
@@ -38,7 +36,7 @@ To just run power measurements, specify a time duration and unselect "Use breakp
 
 Press OK. Lynsyn will now monitor the target and wait until the target reaches the start breakpoint.  Manually start the application on the target and lynsyn will start sampling.  When the application exits, lynsyn will stop sampling and the lynsyn_viewer will show the profile data:
 
-![Profile graph](images/profile_graph.png)
+![Profile graph](images/profilegraph.png)
 
 Here you will see the entire profile run, with a power graph on top and the active functions of the application on the bottom.  Use the mouse scroll wheel together with modifier keys on the keyboard (shift, alt, control) to zoom or adjust different aspects of the graph.  Use the mouse and click-and-drag a region to zoom in on that region.  Left click a point to get point data in the status bar.  Use right mouse button to view the entire dataset. 
 
