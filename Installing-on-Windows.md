@@ -7,4 +7,4 @@
   * Make sure "Lynsyn V3.0" is chosen in the device list
   * Press button "Install Driver" (or "Reinstall Driver")
 
-The software is now ready to be used.  For the graphical tool, run the lynsyn_viewer.exe application. 
+The software is now ready to be used.  For the graphical tool, run the lynsyn_viewer.exe application from the unzipped folder. 
