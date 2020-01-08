@@ -1,6 +1,6 @@
-1. Get the binary distribution of the Lynsyn tools.  
-2. Unzip the file and place the resulting folder at your preferred location
-3. Install the Lynsyn driver:
+* Get the binary distribution of the Lynsyn tools.  
+* Unzip the file and place the resulting folder at your preferred location
+* Install the Lynsyn driver:
   * Plug in the Lynsyn board
   * Open the Zadig application
   * Select menu choice "Options -> List All Devices"
