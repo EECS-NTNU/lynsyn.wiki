@@ -2,7 +2,7 @@
 * Unzip the file and place the resulting folder at your preferred location
 * Install the Lynsyn driver:
   * Plug in the Lynsyn board
-  * Open the Zadig application
+  * Open the Zadig application from the folder you unzipped earlier
   * Select menu choice "Options -> List All Devices"
   * Make sure "Lynsyn V3.0" is chosen in the device list
   * Press button "Install Driver" (or "Reinstall Driver")
