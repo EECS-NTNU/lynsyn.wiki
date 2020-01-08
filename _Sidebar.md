@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Installation]]
+* Installation
   * [[Installing on Linux]]
   * [[Installing on Windows]]
 * [[Lynsyn Hardware]]
