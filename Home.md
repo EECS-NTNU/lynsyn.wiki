@@ -16,7 +16,9 @@ This wiki explains both the hardware boards that exist and the accompanying soft
 
 # General Information
 
-* [[Installation]]
+* Installation:
+  * [[Installing on Linux]]
+  * [[Installing on Windows]]
 * [[Lynsyn Hardware]]
 * [[Lynsyn Software]]
 
