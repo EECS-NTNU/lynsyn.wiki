@@ -1,4 +1,4 @@
-* Get the binary distribution of the Lynsyn tools.  
+* Get the [binary distribution](https://github.com/EECS-NTNU/lynsyn/wiki/lynsyn_windows_x86_64.zip) of the Lynsyn tools.  
 * Unzip the file and place the resulting folder at your preferred location
 * Install the Lynsyn driver:
   * Plug in the Lynsyn board
