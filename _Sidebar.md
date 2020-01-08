@@ -1,5 +1,7 @@
 * [[Home]]
 * [[Installation]]
+  * [[Installing on Linux]]
+  * [[Installing on Windows]]
 * [[Lynsyn Hardware]]
   * [[Lynsyn Original]]
   * [[Lynsyn Lite]]
